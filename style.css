@@ -299,6 +299,8 @@ dialog::backdrop {
 .attribution {
   font-size: 11px;
   text-align: center;
+  color: white;
+  margin: -2rem;
 }
 
 .attribution a {

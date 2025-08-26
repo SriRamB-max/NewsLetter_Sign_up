@@ -1,73 +1,103 @@
 <!DOCTYPE html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- displays site properly based on user's device -->
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <title>
+      Frontend Mentor | Newsletter sign-up form with success message
+    </title>
 
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
-  <link rel="stylesheet" href="./style.css">
-  <title>Frontend Mentor | Newsletter sign-up form with success message</title>
+    <style></style>
+  </head>
 
-  <style>
-    
-  </style>
-</head>
-
-<body>
-  <main>
-    <article class="card">
-      <picture class="card-image">
-        <source srcset="assets/images/illustration-sign-up-desktop.svg" media="(min-width:1440px)" height="593"
-          width="400" />
-        <source srcset="assets/images/illustration-sign-up-tablet.svg" media="(min-width:768px)" height="359"
-          width="528" />
-        <img src="assets/images/illustration-sign-up-mobile.svg" alt="" />
-      </picture>
-      <div class="card-body spacer">
-        <h2>Stay updated!</h2>
-        <p>Join 60,000+ product managers receiving monthly updates on:</p>
-        <ul class="list spacer">
-          <li>Product discovery and building what matters</li>
-          <li>Measuring to ensure updates are a success</li>
-          <li>And much more!</li>
-        </ul>
-        <form id="signup-form" novalidate class="spacer" novalidate method="post" action="#">
-          <label for="email-input">
-            <span> Email address </span>
-            <span class="error" aria-live="polite"></span>
-          </label>
-          <input required id="email-input" type="email" name="email" placeholder=" email@company.com" />
-          <button class="btn" type="submit">
-            Subscribe to monthly newsletter
-          </button>
-        </form>
-      </div>
-      <div class="attribution">
-        Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
-        Coded by <a href="#">Sriram Balamurugan</a>.
-      </div>
-    </article>
-    <dialog id="signup-dialog" class="dialog-success">
-      <div class="dialog-body">
-        <div class="spacer">
-          <img src="assets/images/icon-success.svg" alt="" width="64" height="64" />
-          <h2>Thanks for subscribing!</h2>
-          <p>
-            A confirmation email has been sent to
-            <strong> ash@loremcompany.com </strong>. Please open it and click
-            the button inside to confirm your subscription.
-          </p>
+  <body>
+    <main>
+      <article class="card">
+        <picture class="card-image">
+          <source
+            srcset="assets/images/illustration-sign-up-desktop.svg"
+            media="(min-width:1440px)"
+            height="593"
+            width="400"
+          />
+          <source
+            srcset="assets/images/illustration-sign-up-tablet.svg"
+            media="(min-width:768px)"
+            height="359"
+            width="528"
+          />
+          <img src="assets/images/illustration-sign-up-mobile.svg" alt="" />
+        </picture>
+        <div class="card-body spacer">
+          <h2>Stay updated!</h2>
+          <p>Join 60,000+ product managers receiving monthly updates on:</p>
+          <ul class="list spacer">
+            <li>Product discovery and building what matters</li>
+            <li>Measuring to ensure updates are a success</li>
+            <li>And much more!</li>
+          </ul>
+          <form
+            id="signup-form"
+            novalidate
+            class="spacer"
+            novalidate
+            method="post"
+            action="#"
+          >
+            <label for="email-input">
+              <span> Email address </span>
+              <span class="error" aria-live="polite"></span>
+            </label>
+            <input
+              required
+              id="email-input"
+              type="email"
+              name="email"
+              placeholder=" email@company.com"
+            />
+            <button class="btn" type="submit">
+              Subscribe to monthly newsletter
+            </button>
+          </form>
         </div>
-        <form method="dialog">
-          <button class="btn" type="submit" autofocus>Dismiss message</button>
-        </form>
-      </div>
-    </dialog>
-  </main>
-
-</body>
-<script src="./main.js"></script>
-
+      </article>
+      <dialog id="signup-dialog" class="dialog-success">
+        <div class="dialog-body">
+          <div class="spacer">
+            <img
+              src="assets/images/icon-success.svg"
+              alt=""
+              width="64"
+              height="64"
+            />
+            <h2>Thanks for subscribing!</h2>
+            <p>
+              A confirmation email has been sent to
+              <strong> ash@loremcompany.com </strong>. Please open it and click
+              the button inside to confirm your subscription.
+            </p>
+          </div>
+          <form method="dialog">
+            <button class="btn" type="submit" autofocus>Dismiss message</button>
+          </form>
+        </div>
+      </dialog>
+    </main>
+    <div class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank"
+        >Frontend Mentor</a
+      >. Coded by <a href="#">Sriram Balamurugan</a>.
+    </div>
+  </body>
+  <script src="./main.js"></script>
 </html>
